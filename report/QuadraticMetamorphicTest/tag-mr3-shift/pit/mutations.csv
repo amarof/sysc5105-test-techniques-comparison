@@ -1,0 +1,100 @@
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,formatDouble,100,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,formatDouble,102,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,formatDouble,105,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,main,157,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,main,187,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,142,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,154,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,158,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,161,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,163,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,166,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,170,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,176,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,178,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,183,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,main,193,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,sign,68,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,sign,68,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,sign,68,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,solveQuadratic,37,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,29,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,29,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,29,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,29,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,33,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,38,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,39,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#4]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,39,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#4]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,39,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#4]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,40,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,40,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,53,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,53,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,53,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,54,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,solveQuadratic,55,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,33,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,33,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,37,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#4]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,43,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#4]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,44,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,46,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#4]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,47,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,solveQuadratic,58,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,solveQuadratic,49,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#4]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,solveQuadratic,59,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#3]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,sqrtByNewton,85,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,sqrtByNewton,80,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,sqrtByNewton,80,SURVIVED,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,sqrtByNewton,84,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,sqrtByNewton,84,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,sqrtByNewton,84,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,sqrtByNewton,85,TIMED_OUT,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,sqrtByNewton,77,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,sqrtByNewton,85,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,sqrtByNewton,90,KILLED,"com.solver.QuadraticMetamorphicTest.[engine:junit-jupiter]/[class:com.solver.QuadraticMetamorphicTest]/[test-template:mr3Shift(double, double, double)]/[test-template-invocation:#2]"
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,validateInput,124,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,validateInput,127,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,validateInput,127,NO_COVERAGE,none
+Quadratic.java,com.solver.Quadratic,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,validateInput,130,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDateAndTime,116,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDateAndTime,124,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getDateFromDays,298,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDateFromDays,299,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDateOnly,108,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getDateOnly,99,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,getDateOnly,97,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,getDaysBetweenTwoDate,179,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getDaysBetweenTwoDate,182,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDaysBetweenTwoDate,180,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDaysBetweenTwoDate,184,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDesiredFormat,249,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDesiredFormat,254,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,getHoursBetweenTwoDate,199,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getHoursBetweenTwoDate,202,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getHoursBetweenTwoDate,200,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getHoursBetweenTwoDate,204,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,getMinutesBetweenTwoDates,212,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getMinutesBetweenTwoDates,215,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getMinutesBetweenTwoDates,213,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getMinutesBetweenTwoDates,217,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getTimeOnly,132,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getToday,148,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getTodayWithTime,140,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getTomorrow,157,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getTomorrow,158,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,getTomorrow,162,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getTomorrow,160,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getTomorrow,164,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator,isToday,308,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator,isToday,308,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,parseAnyDate,230,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,parseAnyDate,233,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator,parseDate,241,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,parseDate,239,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,prettifyDate,70,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,prettifyDate,75,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,prettifyDate,83,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,prettifyDate,88,NO_COVERAGE,none
+DateHelper.java,com.fastaccess.tfl.helper.DateHelper$DateFormats,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,getDateFormat,61,NO_COVERAGE,none

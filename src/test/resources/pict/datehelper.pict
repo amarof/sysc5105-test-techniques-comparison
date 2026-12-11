@@ -1,0 +1,26 @@
+# PICT input model for DateHelper.getDaysBetweenTwoDate, getHoursBetweenTwoDate and
+# getMinutesBetweenTwoDates(old, newDate, format).
+# Same classes as DateHelperCombinatorialTest (A, B, C), D = calendar position.
+#
+# Values prefixed with ~ are INVALID classes (the strings do not match the format:
+# the method returns null). PICT never puts two invalid values in the same test case.
+#
+# NOTE: PICT only accepts full-line comments. A "#" after a value on the
+# same line becomes part of the value.
+#
+# A (unit):     days | hours | minutes  (which of the three methods is called)
+# B (order):    before = old before newDate (result < 0, the code computes old - newDate)
+#               same   = same instant (0) | after = old after newDate (result > 0)
+# C (format):   dateonly = dd/MM/yyyy | datetime = dd/MM/yyyy, hh:mma
+#               ~mismatch = a string that does not match the format (invalid)
+# D (calendar): plain    = inside one month
+#               boundary = across a month or year end
+#               leap     = around 29/02/2024 (leap year)
+#
+# Generate with:
+#   .\generate-pict.ps1 -Model src\test\resources\pict\datehelper.pict -OutDir src\test\resources\pict\generated\datehelper
+
+A: days, hours, minutes
+B: before, same, after
+C: dateonly, datetime, ~mismatch
+D: plain, boundary, leap

@@ -1,0 +1,26 @@
+# PICT input model for Quadratic.solveQuadratic(a, b, c)
+# Same classes as QuadraticCombinatorialTest (A, B, C, D).
+#
+# Values prefixed with ~ are INVALID classes (they make the solver throw
+# NotEnoughPrecisionException). PICT never puts two invalid values in the
+# same test case, so one error cannot mask another.
+#
+# NOTE: PICT only accepts full-line comments. A "#" after a value on the
+# same line becomes part of the value.
+#
+# A (a):     neg = a < 0 | ~zero = a = 0 (invalid)          | pos = a > 0
+# B (b):     neg = b < 0 | zero  = b = 0                    | pos = b > 0
+# C (c):     neg = c < 0 | ~zero = c = 0 (invalid)          | pos = c > 0
+# D (scale): int = small integers | decimal = non-integers  |
+#            ~extreme = huge values / precision loss (invalid)
+#
+# D3 "extreme" is marked invalid: it is meant to trigger precision loss
+# (NotEnoughPrecisionException), so combining it with a = 0 or c = 0 would
+# hide which cause produced the exception.
+#
+# Generate with generate-pict.ps1 (orders 2, 3 and max).
+
+A: neg, ~zero, pos
+B: neg, zero, pos
+C: neg, ~zero, pos
+D: int, decimal, ~extreme

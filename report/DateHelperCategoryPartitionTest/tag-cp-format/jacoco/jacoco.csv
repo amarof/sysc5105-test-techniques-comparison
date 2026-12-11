@@ -1,0 +1,5 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+automated-test-gen,com.solver,Quadratic,319,0,34,0,73,0,24,0,7,0
+automated-test-gen,com.solver,NotEnoughPrecisionException,4,0,0,0,2,0,1,0,1,0
+automated-test-gen,com.fastaccess.tfl.helper,DateHelper,257,100,2,4,62,17,14,9,13,7
+automated-test-gen,com.fastaccess.tfl.helper,DateHelper.DateFormats,0,322,0,0,0,24,0,3,0,3
