@@ -4,8 +4,6 @@
 
 > **AI USE** — This README was generated with an AI assistant (Claude). See [AI use](#ai-use) for the complete statement.
 
-**Source code:** https://github.com/amarof/sysc5105-test-techniques-comparison
-
 **Video presentation:** https://sysc5105.amarof.net/
 
 ## Purpose
